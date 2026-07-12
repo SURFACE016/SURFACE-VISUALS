@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Surface Visuals — video editing, videography, and photography by Sofiyullah Ajakore.">
+<title>Surface Visuals — Video Editor & Videographer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================
+     NAVIGATION
+============================================ -->
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">SURFACE<span class="logo-dot">.</span>VISUALS</a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#gallery">Photography</a>
+      <a href="#services">Services</a>
+      <a href="#upload">Send Footage</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+ <main>
+
+<!-- ============================================
+     HERO
+============================================ -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-timecode" id="heroTimecode" aria-hidden="true">00:00:00:00</div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Video Editor · Videographer · Photographer — Lagos, Nigeria</p>
+    <h1 class="hero-title">Every frame<br>is a decision.</h1>
+    <p class="hero-sub">I take raw footage and cut it into stories that land — editing work for the Ramadan Trade Fair, TTT Convention, GRAIN, and more.</p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-primary">View the work</a>
+      <a href="#contact" class="btn btn-ghost">Start a project</a>
+    </div>
+  </div>
+
+  <div class="timeline-strip" aria-hidden="true">
+    <div class="timeline-track">
+      <div class="timeline-playhead"></div>
+      <div class="clip" style="--w:14%"></div>
+      <div class="clip clip-b" style="--w:22%"></div>
+      <div class="clip" style="--w:9%"></div>
+      <div class="clip clip-b" style="--w:18%"></div>
+      <div class="clip" style="--w:12%"></div>
+      <div class="clip clip-b" style="--w:25%"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     ABOUT
+============================================ -->
+<section class="section about" id="about">
+  <div class="section-head reveal">
+    <span class="tc-marker">00:01:00:00</span>
+    <h2>On set, in the timeline.</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>I'm the editor and shooter behind <strong>Surface Visuals</strong> — a video editing, videography, and photography practice built around one idea: footage means nothing until it's cut into a feeling.</p>
+      <p>I've edited content for the <strong>Ramadan Trade Fair</strong> and the <strong>TTT Convention</strong> — turning raw footage into videos that actually get watched. I've also created content for <strong>GRAIN</strong> and shot photography for <strong>MSSN</strong>.</p>
+      <div class="skills-row">
+        <span class="skill-tag">CapCut</span>
+        <span class="skill-tag">Canva</span>
+        <span class="skill-tag">Cinematic LUTs</span>
+        <span class="skill-tag">Event Coverage</span>
+        <span class="skill-tag">Color Grading</span>
+        <span class="skill-tag">Short-form Cuts</span>
+      </div>
+    </div>
+    <div class="about-stats reveal">
+      <div class="stat">
+        <span class="stat-num">4+</span>
+        <span class="stat-label">Projects edited</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">NG</span>
+        <span class="stat-label">Based in Nigeria, open to travel</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">24h</span>
+        <span class="stat-label">Typical turnaround on short cuts</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     PORTFOLIO — Instagram Reels style grid
+============================================ -->
+<section class="section work" id="work">
+  <div class="section-head reveal">
+    <span class="tc-marker">00:02:00:00</span>
+    <h2>Selected cuts.</h2>
+    <p class="section-sub">Hover to preview. Click to watch in full.</p>
+  </div>
+
+  <div class="portfolio-grid" id="portfolioGrid" role="list">
+    <!-- Cards are rendered here by script.js from the PORTFOLIO_ITEMS data array -->
+  </div>
+</section>
+
+<!-- Video lightbox (shared by all portfolio cards) -->
+<div class="video-lightbox" id="videoLightbox" role="dialog" aria-modal="true" aria-label="Video player">
+  <button class="lightbox-close" id="videoLightboxClose" aria-label="Close video">&times;</button>
+  <div class="video-lightbox-frame" id="videoLightboxFrame"></div>
+</div>
+
+<!-- ============================================
+     SERVICES
+============================================ -->
+<section class="section services" id="services">
+  <div class="section-head reveal">
+    <span class="tc-marker">00:03:00:00</span>
+    <h2>What I offer.</h2>
+    <p class="section-sub">Every project is quoted after a quick chat about scope, footage, and deadline.</p>
+  </div>
+
+  <div class="services-grid reveal">
+    <div class="service-card">
+      <h3>General Edits</h3>
+      <p class="service-desc">Everyday content — vlogs, promos, social clips. Trimming, sequencing, music, and clean transitions.</p>
+      <ul class="service-list">
+        <li>Music &amp; sound sync</li>
+        <li>Color correction</li>
+        <li>Delivered in HD</li>
+      </ul>
+      <a href="#contact" class="service-link">Contact for quote →</a>
+    </div>
+
+    <div class="service-card service-card-featured">
+      <span class="featured-tag">Most requested</span>
+      <h3>Talking Head Videos</h3>
+      <p class="service-desc">Podcasts, interviews, and to-camera videos — clean cuts, jump-cut pacing, captions, and B-roll placement.</p>
+      <ul class="service-list">
+        <li>Jump-cut &amp; pacing cleanup</li>
+        <li>Captions/subtitles</li>
+        <li>B-roll &amp; graphic overlays</li>
+      </ul>
+      <a href="#contact" class="service-link">Contact for quote →</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Real Estate Videos</h3>
+      <p class="service-desc">Property walkthroughs and listing videos — smooth transitions, music, and a pace that keeps viewers watching.</p>
+      <ul class="service-list">
+        <li>Walkthrough sequencing</li>
+        <li>Color grading</li>
+        <li>Branded intro/outro</li>
+      </ul>
+      <a href="#contact" class="service-link">Contact for quote →</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Event Recaps</h3>
+      <p class="service-desc">Conferences, fairs, and conventions — turning hours of raw event footage into a highlight reel people share.</p>
+      <ul class="service-list">
+        <li>Full event footage edit</li>
+        <li>Highlight reel + long-form recap</li>
+        <li>Photo editing add-on available</li>
+      </ul>
+      <a href="#contact" class="service-link">Contact for quote →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <div class="section-head reveal">
+    <span class="tc-marker">00:04:00:00</span>
+    <h2>Photography.</h2>
+  </div>
+
+  <div class="slideshow reveal" id="akysSlideshow">
+    <div class="slideshow-stage">
+        <div class="slide active" data-index="0">
+          <img src="IMG_2473.jpg" alt="AKYS photography 1" loading="eager">
+        </div>
+        <div class="slide" data-index="1">
+          <img src="IMG_2481.jpg" alt="AKYS photography 2" loading="lazy">
+        </div>
+        <div class="slide" data-index="2">
+          <img src="IMG_2488.jpg" alt="AKYS photography 3" loading="lazy">
+        </div>
+        <div class="slide" data-index="3">
+          <img src="IMG_2488 (1).jpg" alt="AKYS photography 4" loading="lazy">
+        </div>
+        <div class="slide" data-index="4">
+          <img src="IMG_2491.jpg" alt="AKYS photography 5" loading="lazy">
+        </div>
+        <div class="slide" data-index="5">
+          <img src="IMG_2519.jpg" alt="AKYS photography 6" loading="lazy">
+        </div>
+        <div class="slide" data-index="6">
+          <img src="IMG_2618.jpg" alt="AKYS photography 7" loading="lazy">
+        </div>
+        <div class="slide" data-index="7">
+          <img src="IMG_2737.jpg" alt="AKYS photography 8" loading="lazy">
+        </div>
+        <div class="slide" data-index="8">
+          <img src="IMG_2744.jpg" alt="AKYS photography 9" loading="lazy">
+        </div>
+        <div class="slide" data-index="9">
+          <img src="IMG_2840.jpg" alt="AKYS photography 10" loading="lazy">
+        </div>
+        <div class="slide" data-index="10">
+          <img src="IMG_2884.jpg" alt="AKYS photography 11" loading="lazy">
+        </div>
+        <div class="slide" data-index="11">
+          <img src="MSSN1.jpeg" alt="MSSN photography 12" loading="lazy">
+        </div>
+        <div class="slide" data-index="12">
+          <img src="MSSN2.jpeg" alt="MSSN photography 13" loading="lazy">
+        </div>
+        <div class="slide" data-index="13">
+          <img src="MSSN3.jpeg" alt="MSSN photography 14" loading="lazy">
+        </div>
+        <div class="slide" data-index="14">
+          <img src="MSSN4" alt="MSSN photography 15" loading="lazy">
+        </div>
+        <div class="slide" data-index="15">
+          <img src="MSSN5.jpeg" alt="AKYS photography 16" loading="lazy">
+        </div>
+        <div class="slide" data-index="16">
+          <img src="MSSN6.jpeg" alt="AKYS photography 17" loading="lazy">
+        </div>
+        <div class="slide" data-index="17">
+          <img src="MSSN7.jpeg" alt="AKYS photography 18" loading="lazy">
+        </div>
+        <div class="slide" data-index="18">
+          <img src="MSSN8.jpeg" alt="AKYS photography 19" loading="lazy">
+        </div>
+        <div class="slide" data-index="19">
+          <img src="MSSN9.jpeg" alt="AKYS photography 20" loading="lazy">
+        </div>
+        <div class="slide" data-index="20">
+          <img src="MSSN10.jpeg" alt="AKYS photography 21" loading="lazy">
+        </div>
+        <div class="slide" data-index="21">
+          <img src="MSSN11.jpeg" alt="AKYS photography 22" loading="lazy">
+        </div>
+      <button class="slide-arrow slide-prev" aria-label="Previous photo">&#8249;</button>
+      <button class="slide-arrow slide-next" aria-label="Next photo">&#8250;</button>
+      <div class="slide-counter"><span id="slideCounterCurrent">01</span> / <span id="slideCounterTotal">22</span></div>
+    </div>
+
+    <div class="slide-thumbs" id="slideThumbs">
+        <button class="slide-thumb active" data-index="0" aria-label="View photo 1">
+          <img src="IMG_2473.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="1" aria-label="View photo 2">
+          <img src="IMG_2481.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="2" aria-label="View photo 3">
+          <img src="IMG_2488.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="3" aria-label="View photo 4">
+          <img src="IMG_2488 (1).jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="4" aria-label="View photo 5">
+          <img src="IMG_2491.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="5" aria-label="View photo 6">
+          <img src="IMG_2519.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="6" aria-label="View photo 7">
+          <img src="IMG_2618.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="7" aria-label="View photo 8">
+          <img src="IMG_2737.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="8" aria-label="View photo 9">
+          <img src="IMG_2744.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="9" aria-label="View photo 10">
+          <img src="IMG_2840.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="10" aria-label="View photo 11">
+          <img src="IMG_2884.jpg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="11" aria-label="View photo 12">
+          <img src="MSSN1.jpeg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="12" aria-label="View photo 13">
+          <img src="MSSN2.jpeg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="13" aria-label="View photo
+  14">
+            <img src="MSSN3.jpeg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="14" aria-label="View photo 15">
+            <img src="MSSN4" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="15" aria-label="View photo
+  16">
+              <img src="MSSN5.jpeg" alt="" loading="lazy">  
+      </button>
+        <button class="slide-thumb" data-index="16" aria-label="View photo 17">
+            <img src="MSSN6.jpeg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="17" aria-label="View photo 18">
+            <img src="MSSN7.jpeg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="18" aria-label="View photo 19">
+            <img src="MSSN8.jpeg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="19" aria-label="View photo 20">
+            <img src="MSSN9.jpeg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="20" aria-label="View photo 21">
+            <img src="MSSN10.jpeg" alt="" loading="lazy">
+        </button>
+        <button class="slide-thumb" data-index="21" aria-label="View photo 22">
+            <img src="MSSN11.jpeg" alt="" loading="lazy">
+        </button>
+        
+    </div>
+  </div>
+
+<section class="section upload-section" id="upload">
+  <div class="section-head reveal">
+    <span class="tc-marker">00:05:00:00</span>
+    <h2>Send me your footage.</h2>
+    <p class="section-sub">Drop your raw clips or reference files here. For large files, use WhatsApp or email instead.</p>
+  </div>
+
+  <div class="upload-box reveal" id="uploadBox">
+    <input type="file" id="fileInput" accept="video/*" multiple hidden>
+    <div class="upload-content">
+      <svg class="upload-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M24 6V30M24 6L15 15M24 6L33 15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M8 32V36C8 39.3137 10.6863 42 14 42H34C37.3137 42 40 39.3137 40 36V32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p class="upload-title">Drag &amp; drop your video files</p>
+      <p class="upload-hint">or</p>
+      <button class="btn btn-primary" id="browseBtn" type="button">Browse files</button>
+    </div>
+    <ul class="file-list" id="fileList"></ul>
+  </div>
+
+  <div class="upload-alt">
+    <p>Sending large raw footage? Use one of these instead:</p>
+    <div class="upload-alt-links">
+      <a href="https://wa.me/2348146397205" target="_blank" rel="noopener" class="alt-link">Send via WhatsApp</a>
+      <a href="mailto:sofiyullahajakore@gmail.com" class="alt-link">Send via Email</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     TESTIMONIALS
+============================================ -->
+<section class="section testimonials" id="testimonials">
+  <div class="section-head reveal">
+    <span class="tc-marker">00:06:00:00</span>
+    <h2>What clients say.</h2>
+  </div>
+  <div class="testimonial-grid reveal">
+    <blockquote class="testimonial-card">
+      <p>"Turned two days of chaotic event footage into a recap that actually made people want to attend next year."</p>
+      <cite>— Event Organizer, Trade Fair</cite>
+    </blockquote>
+    <blockquote class="testimonial-card">
+      <p>"Fast turnaround, clean cuts, and he actually listens to feedback instead of just doing his own thing."</p>
+      <cite>— Brand Client</cite>
+    </blockquote>
+    <blockquote class="testimonial-card">
+      <p>"The color grading alone made our footage look like a completely different budget."</p>
+      <cite>— Convention Committee</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============================================
+     CONTACT
+============================================ -->
+<section class="section contact" id="contact">
+  <div class="section-head reveal">
+    <span class="tc-marker">00:07:00:00</span>
+    <h2>Let's cut something together.</h2>
+  </div>
+
+  <div class="contact-grid reveal">
+    <form class="contact-form" id="contactForm" novalidate>
+      <label for="cf-name">Name
+        <input type="text" id="cf-name" name="name" required autocomplete="name">
+      </label>
+      <label for="cf-email">Email
+        <input type="email" id="cf-email" name="email" required autocomplete="email">
+      </label>
+      <label for="cf-message">Tell me about your project
+        <textarea id="cf-message" name="message" rows="4" required></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary">Send message</button>
+      <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="contact-direct">
+      <a href="https://wa.me/2348146397205" target="_blank" rel="noopener" class="contact-item">
+        <span class="contact-label">WhatsApp</span>
+        <span class="contact-value">0814 639 7205</span>
+      </a>
+      <a href="mailto:sofiyullahajakore@gmail.com" class="contact-item">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">sofiyullahajakore@gmail.com</span>
+      </a>
+      <a href="https://instagram.com/ajakoresofiyullah" target="_blank" rel="noopener" class="contact-item">
+        <span class="contact-label">Instagram</span>
+        <span class="contact-value">@ajakoresofiyullah</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================
+     FOOTER
+============================================ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#top" class="footer-logo">SURFACE<span class="logo-dot">.</span>VISUALS</a>
+    <p class="footer-tagline">Video Editing · Videography · Photography</p>
+    <div class="footer-socials">
+      <a href="https://wa.me/2348146397205" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+      <a href="mailto:sofiyullahajakore@gmail.com" aria-label="Email">Email</a>
+      <a href="https://instagram.com/ajakoresofiyullah" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> Surface Visuals. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
