@@ -317,13 +317,22 @@ function initContactForm() {
   const note = document.getElementById('formNote');
   if (!form || !note) return;
 
-  form.addEventListener('submit', e => {
+  form.addEventListener('submit', async e => {
     e.preventDefault();
-    // NOTE: This form does not send email yet. To make it functional,
-    // integrate EmailJS (emailjs.send(...)) or Formspree (POST to your
-    // form endpoint) right here, using form.elements to read field values.
-    note.textContent = 'Thanks — for now, please also reach out directly via WhatsApp or email below so I see it right away.';
-    form.reset();
+    note.textContent = 'Sending...';
+
+    try {
+      const formData = new FormData(form);
+      await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(formData).toString()
+      });
+      note.textContent = "Message sent — I'll get back to you soon. You can also reach me directly via WhatsApp or email below.";
+      form.reset();
+    } catch (err) {
+      note.textContent = "Something went wrong sending that. Please reach out directly via WhatsApp or email below instead.";
+    }
   });
 }
 
